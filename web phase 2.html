@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Finance Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>💸 Welcome to Smart Finance Planner</h1>
+    <p class="greeting">Plan your savings smartly and reach your goals faster!</p>
+  </header>
+
+  <main>
+    <section class="input-section">
+      <h2>Enter Your Monthly Details</h2>
+      <form id="financeForm">
+        <label>Monthly Income (₹): 
+          <input type="number" id="income" max="10000000" placeholder="Max ₹1 Cr" required />
+        </label><br>
+        
+        <label>Monthly Expenses (₹): 
+          <input type="number" id="expenses" placeholder="Total expenses..." required />
+        </label><br>
+
+        <label>Savings Goal (₹): 
+          <input type="number" id="goal" placeholder="e.g. ₹50,000" required />
+        </label><br>
+
+        <button type="submit">Generate Plan</button>
+      </form>
+    </section>
+
+    <section class="output-section" id="outputSection" style="display: none;">
+      <h2>📊 Your Saving Plan</h2>
+      <p id="summary"></p>
+      <div id="tips"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Finance Planner • Built by You 💻</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
